@@ -1,12 +1,14 @@
 # Cybersecurity — Malware Research & Educational Lab
 
-\<p align="left">   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />   \<img src="[https://img.shields.io/badge/Cryptography-Fernet-2E8B57?style=for-the-badge](https://img.shields.io/badge/Cryptography-Fernet-2E8B57?style=for-the-badge)" alt="Cryptography" />   \<img src="[https://img.shields.io/badge/Email-SMTP-4B5563?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-SMTP-4B5563?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="SMTP" /> \</p>
-
-\<p align="left">   \<img src="[https://img.shields.io/badge/Research-Ransomware-8B5CF6?style=flat-square](https://img.shields.io/badge/Research-Ransomware-8B5CF6?style=flat-square)" alt="Ransomware Research" />   \<img src="[https://img.shields.io/badge/Research-Keylogger-DC6B35?style=flat-square](https://img.shields.io/badge/Research-Keylogger-DC6B35?style=flat-square)" alt="Keylogger Research" />   \<img src="[https://img.shields.io/badge/Purpose-Educational-2563EB?style=flat-square](https://img.shields.io/badge/Purpose-Educational-2563EB?style=flat-square)" alt="Educational Purpose" />   \<img src="[https://img.shields.io/badge/Status-Academic_Project-64748B?style=flat-square](https://img.shields.io/badge/Status-Academic_Project-64748B?style=flat-square)" alt="Academic Project" /> \</p>
-
-\<p align="left">   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-111827?style=flat-square](https://img.shields.io/badge/Focus-Cybersecurity-111827?style=flat-square)" alt="Cybersecurity" />   \<img src="[https://img.shields.io/badge/Environment-Controlled_Lab-0F766E?style=flat-square](https://img.shields.io/badge/Environment-Controlled_Lab-0F766E?style=flat-square)" alt="Controlled Lab" /> \</p>
-
-
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
+![Cryptography](https://img.shields.io/badge/Cryptography-Fernet-green)
+![SMTP](https://img.shields.io/badge/Email-SMTP-gray)
+![Ransomware](https://img.shields.io/badge/Research-Ransomware-purple)
+![Keylogger](https://img.shields.io/badge/Research-Keylogger-orange)
+![Educational](https://img.shields.io/badge/Purpose-Educational-blue)
+![Academic](https://img.shields.io/badge/Status-Academic_Project-lightgrey)
+![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-black)
+![Controlled Lab](https://img.shields.io/badge/Environment-Controlled_Lab-teal)
 ## Overview
 
 Este repositório reúne projetos experimentais desenvolvidos em Python, com finalidade exclusivamente educacional, voltados ao estudo de conceitos relacionados a ameaças digitais e Segurança da Informação.
