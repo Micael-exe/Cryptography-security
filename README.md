@@ -4,12 +4,7 @@
 
 \<p align="left">   \<img src="[https://img.shields.io/badge/Research-Ransomware-8B5CF6?style=flat-square](https://img.shields.io/badge/Research-Ransomware-8B5CF6?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Research-Keylogger-DC6B35?style=flat-square](https://img.shields.io/badge/Research-Keylogger-DC6B35?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Purpose-Educational-2563EB?style=flat-square](https://img.shields.io/badge/Purpose-Educational-2563EB?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Status-Academic%20Project-64748B?style=flat-square](https://img.shields.io/badge/Status-Academic%20Project-64748B?style=flat-square)" /> \</p>
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-111827?style=flat-square](https://img.shields.io/badge/Focus-Cybersecurity-111827?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Environment-Controlled%20Lab-0F766E?style=flat-square](https://img.shields.io/badge/Environment-Controlled%20Lab-0F766E?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-16A34A?style=flat-square](https://img.shields.io/badge/License-MIT-16A34A?style=flat-square)" />
-\</p>
-
+\<p align="left">   \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-111827?style=flat-square](https://img.shields.io/badge/Focus-Cybersecurity-111827?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Environment-Controlled%20Lab-0F766E?style=flat-square](https://img.shields.io/badge/Environment-Controlled%20Lab-0F766E?style=flat-square)" /> \</p>
 
 ## Overview
 
@@ -64,14 +59,14 @@ Estudo experimental sobre mecanismos de monitoramento de entradas do teclado e c
 
 ## Technologies
 
-| Tecnologia | Finalidade |
-|---|---|
-| Python | Linguagem de programação principal |
-| Cryptography | Biblioteca para operações criptográficas |
-| Fernet | Implementação de criptografia simétrica autenticada |
-| OS | Manipulação e identificação de arquivos e diretórios |
-| SMTP | Estudo da comunicação por e-mail |
-| Email | Conceitos relacionados ao envio de mensagens |
+| Tecnologia   | Finalidade                                           |
+| ------------ | ---------------------------------------------------- |
+| Python       | Linguagem de programação principal                   |
+| Cryptography | Biblioteca para operações criptográficas             |
+| Fernet       | Implementação de criptografia simétrica autenticada  |
+| OS           | Manipulação e identificação de arquivos e diretórios |
+| SMTP         | Estudo da comunicação por e-mail                     |
+| Email        | Conceitos relacionados ao envio de mensagens         |
 
 ## Project Structure
 
@@ -99,6 +94,16 @@ Malware/
 ```
 
 *Observação: a estrutura do Keylogger deverá ser atualizada conforme os arquivos correspondentes forem adicionados ao repositório.*
+
+## Cryptographic Concepts
+
+O projeto utiliza a biblioteca `cryptography`, especificamente o módulo Fernet, para abordar conceitos como:
+
+- Geração de chaves criptográficas.
+- Criptografia simétrica.
+- Proteção e armazenamento de chaves.
+- Integridade e autenticação dos dados.
+- Recuperação de informações mediante utilização da chave correspondente.
 
 ## Security Notice
 
@@ -133,6 +138,6 @@ Projeto desenvolvido como parte dos estudos na área de **Cybersecurity, Python 
 
 ---
 
-<p align="center">
-  Cybersecurity Research | Malware Analysis | Python
-</p>
+\<p align="center">
+&#x20; Cybersecurity Research | Malware Analysis | Python
+\</p>
