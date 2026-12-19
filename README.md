@@ -1,3 +1,6 @@
+
+<div align="center">
+
 # Cybersecurity — Malware Research & Educational Lab
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
@@ -9,6 +12,9 @@
 ![Academic](https://img.shields.io/badge/Status-Academic_Project-lightgrey)
 ![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-black)
 ![Controlled Lab](https://img.shields.io/badge/Environment-Controlled_Lab-teal)
+
+</div>
+
 ## Overview
 
 Este repositório reúne projetos experimentais desenvolvidos em Python, com finalidade exclusivamente educacional, voltados ao estudo de conceitos relacionados a ameaças digitais e Segurança da Informação.
