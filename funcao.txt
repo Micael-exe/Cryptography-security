@@ -1,0 +1,4 @@
+1- Vai Ficar fucionano em segundo plano.
+2- Toda vez que o Usuario digitar uma tecla, o programa vai capturar essa tecla.
+3- o que for digitado vai ficar gravado em arquivo txt.
+4-o arquivo vai mostrar tudo que foi digitado, de forma senquencial.
