@@ -1,27 +1,66 @@
-# Ransomware — Educational Research
+# Cybersecurity — Malware Research & Educational Lab
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
-![Cryptography](https://img.shields.io/badge/Cryptography-Fernet-2E8B57?style=flat-square)
-![Purpose](https://img.shields.io/badge/Purpose-Educational-blue?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Academic%20Project-lightgrey?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+\<p align="left">   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Cryptography-Fernet-2E8B57?style=for-the-badge](https://img.shields.io/badge/Cryptography-Fernet-2E8B57?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Email-SMTP-4B5563?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-SMTP-4B5563?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</p>
+
+\<p align="left">   \<img src="[https://img.shields.io/badge/Research-Ransomware-8B5CF6?style=flat-square](https://img.shields.io/badge/Research-Ransomware-8B5CF6?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Research-Keylogger-DC6B35?style=flat-square](https://img.shields.io/badge/Research-Keylogger-DC6B35?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Purpose-Educational-2563EB?style=flat-square](https://img.shields.io/badge/Purpose-Educational-2563EB?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Status-Academic%20Project-64748B?style=flat-square](https://img.shields.io/badge/Status-Academic%20Project-64748B?style=flat-square)" /> \</p>
+
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Cybersecurity-111827?style=flat-square](https://img.shields.io/badge/Focus-Cybersecurity-111827?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Environment-Controlled%20Lab-0F766E?style=flat-square](https://img.shields.io/badge/Environment-Controlled%20Lab-0F766E?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/License-MIT-16A34A?style=flat-square](https://img.shields.io/badge/License-MIT-16A34A?style=flat-square)" />
+\</p>
+
 
 ## Overview
 
-Este repositório apresenta um projeto experimental desenvolvido em Python para fins exclusivamente educacionais, com foco no estudo dos conceitos de criptografia de arquivos e no funcionamento de ameaças classificadas como Ransomware.
+Este repositório reúne projetos experimentais desenvolvidos em Python, com finalidade exclusivamente educacional, voltados ao estudo de conceitos relacionados a ameaças digitais e Segurança da Informação.
 
-O projeto explora conceitos relacionados à criptografia simétrica, geração e armazenamento de chaves criptográficas e recuperação de arquivos.
+O laboratório contempla duas categorias de ameaças:
 
-Seu desenvolvimento tem como finalidade contribuir para o aprendizado de conceitos fundamentais de Segurança da Informação, permitindo compreender mecanismos utilizados em determinadas ameaças cibernéticas.
+- **Ransomware:** estudo dos conceitos de criptografia de arquivos, geração e armazenamento de chaves criptográficas.
+- **Keylogger:** estudo dos conceitos de monitoramento de entradas do teclado e transmissão de registros por e-mail.
 
-## Objectives
+O objetivo é compreender os mecanismos técnicos envolvidos nessas ameaças, seus possíveis impactos e a importância de desenvolver estratégias de prevenção, identificação e proteção de informações.
+
+## Research Objectives
 
 - Estudar os fundamentos da criptografia simétrica.
 - Compreender a utilização da biblioteca Cryptography.
 - Analisar o funcionamento do algoritmo Fernet.
-- Conhecer os mecanismos de geração e armazenamento de chaves.
-- Compreender os impactos de ataques do tipo Ransomware.
-- Desenvolver conhecimentos relacionados à prevenção e proteção de dados.
+- Conhecer mecanismos de geração e armazenamento de chaves.
+- Compreender o funcionamento conceitual de Keyloggers.
+- Estudar os riscos associados ao monitoramento de entradas.
+- Conhecer conceitos de comunicação por e-mail utilizando SMTP.
+- Desenvolver conhecimentos relacionados à prevenção e detecção de ameaças digitais.
+
+## Projects
+
+### 1. Ransomware Research
+
+Estudo experimental sobre mecanismos de criptografia de arquivos e conceitos associados a ameaças do tipo Ransomware.
+
+**Principais conceitos abordados:**
+
+- Criptografia simétrica.
+- Geração e armazenamento de chaves criptográficas.
+- Utilização da biblioteca Cryptography.
+- Implementação do algoritmo Fernet.
+- Integridade e autenticação de dados.
+- Impactos relacionados à disponibilidade de informações.
+
+### 2. Keylogger Research
+
+Estudo experimental sobre mecanismos de monitoramento de entradas do teclado e comunicação por e-mail.
+
+**Principais conceitos abordados:**
+
+- Funcionamento conceitual de Keyloggers.
+- Monitoramento de entradas em ambientes controlados.
+- Riscos relacionados à captura de informações digitadas.
+- Comunicação utilizando protocolos de e-mail.
+- Conceitos de SMTP.
+- Riscos de exposição e transmissão de informações sensíveis.
+- Prevenção e identificação de monitoramento não autorizado.
 
 ## Technologies
 
@@ -31,6 +70,8 @@ Seu desenvolvimento tem como finalidade contribuir para o aprendizado de conceit
 | Cryptography | Biblioteca para operações criptográficas |
 | Fernet | Implementação de criptografia simétrica autenticada |
 | OS | Manipulação e identificação de arquivos e diretórios |
+| SMTP | Estudo da comunicação por e-mail |
+| Email | Conceitos relacionados ao envio de mensagens |
 
 ## Project Structure
 
@@ -51,54 +92,47 @@ Malware/
 │
 ├── ransoware.py
 ├── descriptografar.py
-└── secret.key
+├── secret.key
+│
+└── [Keylogger]
+    └── Arquivos do projeto
 ```
 
-### Main Components
-
-- **ransoware.py:** Arquivo principal que contém a implementação dos conceitos de geração de chaves, criptografia de arquivos e criação de uma mensagem demonstrativa de resgate.
-- **descriptografar.py:** Arquivo destinado ao estudo da etapa de recuperação de dados. Atualmente, encontra-se sem implementação.
-- **secret.key:** Arquivo relacionado ao armazenamento da chave criptográfica.
-- **test_file/:** Diretório com arquivos de texto utilizados como referências para o ambiente de estudo.
-- **.vscode/:** Configurações relacionadas ao ambiente de desenvolvimento.
-- **.github/:** Arquivos auxiliares de configuração e ferramentas do ambiente de desenvolvimento.
-
-## Cryptographic Concepts
-
-O projeto utiliza a biblioteca `cryptography`, especificamente o módulo Fernet, para abordar conceitos como:
-
-- Geração de chaves criptográficas.
-- Criptografia simétrica.
-- Proteção e armazenamento de chaves.
-- Integridade e autenticação dos dados.
-- Recuperação de informações mediante utilização da chave correspondente.
+*Observação: a estrutura do Keylogger deverá ser atualizada conforme os arquivos correspondentes forem adicionados ao repositório.*
 
 ## Security Notice
 
-**Este projeto é exclusivamente educacional e demonstrativo.**
+**Este repositório possui finalidade exclusivamente educacional, experimental e acadêmica.**
 
-Não foi desenvolvido para utilização maliciosa, comprometimento de sistemas, extorsão ou qualquer atividade não autorizada.
+As implementações abordam conceitos relacionados a ameaças digitais que podem comprometer a integridade, a disponibilidade e a confidencialidade das informações.
 
-A implementação contém operações capazes de criptografar e sobrescrever arquivos, podendo ocasionar perda de acesso permanente aos dados.
+Algumas operações demonstradas podem modificar arquivos ou envolver o tratamento de informações digitadas.
 
-Por esse motivo, o projeto deve ser considerado apenas como material de estudo.
+Por esse motivo:
 
-Não utilize o código em sistemas de produção, computadores de terceiros ou ambientes que contenham informações importantes.
+- Não utilize os projetos em computadores de terceiros.
+- Não utilize informações pessoais ou credenciais reais.
+- Não realize monitoramento sem autorização expressa.
+- Não utilize os componentes em ambientes de produção.
+- Realize estudos exclusivamente em ambientes isolados e controlados.
+- Utilize somente dados fictícios para fins demonstrativos.
 
-## Disclaimer
+O objetivo é compreender os riscos dessas tecnologias e contribuir para a formação em Segurança da Informação, não promover atividades maliciosas.
 
-Este repositório não representa uma ferramenta de segurança ou um produto destinado à utilização operacional.
+## Ethical Disclaimer
 
-O autor não incentiva, apoia ou assume responsabilidade por utilizações indevidas do material disponibilizado.
+O autor não incentiva, apoia ou assume responsabilidade por utilizações indevidas do material disponibilizado neste repositório.
 
-Todo o conteúdo possui finalidade acadêmica, experimental e de conscientização sobre ameaças digitais.
+O desenvolvimento e o estudo dos componentes apresentados devem respeitar a privacidade, a legislação aplicável e os princípios éticos da Segurança da Informação.
+
+Este material não deve ser interpretado como uma ferramenta destinada à utilização operacional contra terceiros.
 
 ## Author
 
-Projeto desenvolvido como parte dos estudos na área de **Cybersecurity e Segurança da Informação**.
+Projeto desenvolvido como parte dos estudos na área de **Cybersecurity, Python e Segurança da Informação**.
 
 ---
 
 <p align="center">
-  Educational Research | Information Security | Python
+  Cybersecurity Research | Malware Analysis | Python
 </p>
